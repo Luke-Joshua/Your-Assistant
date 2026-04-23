@@ -1,0 +1,431 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9FB7554F-055D-4638-9A0C-0954DA6E5FDD}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Simone</RootNamespace>
+    <AssemblyName>Simone</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>
+    </DocumentationFile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Resources\Icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="policy.2.0.taglib-sharp">
+      <HintPath>..\..\packages\taglib.2.1.0.0\lib\policy.2.0.taglib-sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="taglib-sharp">
+      <HintPath>..\..\packages\taglib.2.1.0.0\lib\taglib-sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AlbumArtForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AlbumArtForm.Designer.cs">
+      <DependentUpon>AlbumArtForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CalledCommand.cs" />
+    <Compile Include="Cmd.cs" />
+    <Compile Include="CommandHandlers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CommandsListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CommandsListForm.Designer.cs">
+      <DependentUpon>CommandsListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CustomControls.cs" />
+    <Compile Include="DevForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DevForm.Designer.cs">
+      <DependentUpon>DevForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DictationPadForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DictationPadForm.Designer.cs">
+      <DependentUpon>DictationPadForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Emails.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Emails.Designer.cs">
+      <DependentUpon>Emails.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EventsViewer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EventsViewer.Designer.cs">
+      <DependentUpon>EventsViewer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExHandle.cs" />
+    <Compile Include="FF_Item.cs" />
+    <Compile Include="FF_Tab.cs" />
+    <Compile Include="FileList.cs" />
+    <Compile Include="FileListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FileListForm.Designer.cs">
+      <DependentUpon>FileListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FileListItem.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormattedForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormattedForm.Designer.cs">
+      <DependentUpon>FormattedForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmNotification.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmNotification.Designer.cs">
+      <DependentUpon>frmNotification.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GetTextForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GetTextForm.Designer.cs">
+      <DependentUpon>GetTextForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="italk_theme_-_c#.cs" />
+    <Compile Include="ListForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ListForm.Designer.cs">
+      <DependentUpon>ListForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MediaControl.cs" />
+    <Compile Include="MusicLibary.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MusicLibary.Designer.cs">
+      <DependentUpon>MusicLibary.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NB.cs" />
+    <Compile Include="NewCmdForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewCmdForm.Designer.cs">
+      <DependentUpon>NewCmdForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="RSS Feed.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RSS Feed.Designer.cs">
+      <DependentUpon>RSS Feed.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SettingsForm.Designer.cs">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SmallUI.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SmallUI.Designer.cs">
+      <DependentUpon>SmallUI.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TypeInCommand.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TypeInCommand.Designer.cs">
+      <DependentUpon>TypeInCommand.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AlbumArtForm.resx">
+      <DependentUpon>AlbumArtForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CommandsListForm.resx">
+      <DependentUpon>CommandsListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DevForm.resx">
+      <DependentUpon>DevForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DictationPadForm.resx">
+      <DependentUpon>DictationPadForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EventsViewer.resx">
+      <DependentUpon>EventsViewer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FileListForm.resx">
+      <DependentUpon>FileListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormattedForm.resx">
+      <DependentUpon>FormattedForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmNotification.resx">
+      <DependentUpon>frmNotification.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GetTextForm.resx">
+      <DependentUpon>GetTextForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ListForm.resx">
+      <DependentUpon>ListForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MusicLibary.resx">
+      <DependentUpon>MusicLibary.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewCmdForm.resx">
+      <DependentUpon>NewCmdForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SettingsForm.resx">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SmallUI.resx">
+      <DependentUpon>SmallUI.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TypeInCommand.resx">
+      <DependentUpon>TypeInCommand.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\DataSources\FileList.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="Shell32">
+      <Guid>{50A7E9B0-70EF-11D1-B75A-00A0C90564FE}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Settings.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-mute-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-audio-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-play-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DeAlfa-Next-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DeAlfa-Previous-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DeAlfa-LessVol-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DeAlfa-MoreVol-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-pause-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-shuffle-100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New-Command.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot_2018-07-03-00-33-21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot_2018-07-03-00-33-26.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot_2018-07-03-00-33-34.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Play-List.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Command-Settings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Play-Box.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Dictation.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.6.1">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.6.1 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Image1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Image2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-settings-96.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-settings-48 .png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\7.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-database-administrator-96.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-database-administrator-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-add-to-database-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-minimize-window-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-close-window-48.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icons8-music-96.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

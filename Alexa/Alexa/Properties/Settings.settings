@@ -1,0 +1,235 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="Simone.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="UsersName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">____!____</Value>
+    </Setting>
+    <Setting Name="MusicLibrary" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="VideoLibrary" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="WeatherLocation" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Example: London, UK</Value>
+    </Setting>
+    <Setting Name="CommandsSeperator" Type="System.String" Scope="User">
+      <Value Profile="(Default)">»SeP_CMd«</Value>
+    </Setting>
+    <Setting Name="CommandNodeSeperator" Type="System.String" Scope="User">
+      <Value Profile="(Default)">»,;,«</Value>
+    </Setting>
+    <Setting Name="MCCommandSeperator" Type="System.String" Scope="User">
+      <Value Profile="(Default)">»SuB_CmD«</Value>
+    </Setting>
+    <Setting Name="MCNodeSeperator" Type="System.String" Scope="User">
+      <Value Profile="(Default)">»SuB_;«</Value>
+    </Setting>
+    <Setting Name="SettingsFolder" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="FirstTimeRun" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="LastRun" Type="System.DateTime" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="UserIsMale" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="UsersStatus" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Doctor</Value>
+    </Setting>
+    <Setting Name="UsersFullName" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="Volume" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">100</Value>
+    </Setting>
+    <Setting Name="UseConfidenceCheck" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="UseRejectedWords" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="PiecesToRemoveFromTitles" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;( )&lt;/string&gt;
+  &lt;string&gt;(  )&lt;/string&gt;
+  &lt;string&gt;Video&lt;/string&gt;
+  &lt;string&gt;Video Edit&lt;/string&gt;
+  &lt;string&gt;Song&lt;/string&gt;
+  &lt;string&gt;Release&lt;/string&gt;
+  &lt;string&gt;160kbps&lt;/string&gt;
+  &lt;string&gt;128kbps&lt;/string&gt;
+  &lt;string&gt;120kbps&lt;/string&gt;
+  &lt;string&gt;Official Video HD&lt;/string&gt;
+  &lt;string&gt;OFFICIAL VIDEO&lt;/string&gt;
+  &lt;string&gt;Lyric Video&lt;/string&gt;
+  &lt;string&gt;Lyrics&lt;/string&gt;
+  &lt;string&gt;Explicit&lt;/string&gt;
+  &lt;string&gt;EXPLICIT&lt;/string&gt;
+  &lt;string&gt;Lyric&lt;/string&gt;
+  &lt;string&gt;Video&lt;/string&gt;
+  &lt;string&gt;Official Music&lt;/string&gt;
+  &lt;string&gt;Music Video&lt;/string&gt;
+  &lt;string&gt;MUSIC VIDEO&lt;/string&gt;
+  &lt;string&gt;OFFICIAL&lt;/string&gt;
+  &lt;string&gt;Music Video Edit&lt;/string&gt;
+  &lt;string&gt;Performance Video&lt;/string&gt;
+  &lt;string&gt;Original Mix&lt;/string&gt;
+  &lt;string&gt;Official&lt;/string&gt;
+  &lt;string&gt;Audio&lt;/string&gt;
+  &lt;string&gt;Audio&lt;/string&gt;
+  &lt;string&gt;Video&lt;/string&gt;
+  &lt;string&gt;Official Video HD&lt;/string&gt;
+  &lt;string&gt;FazMusic.Net&lt;/string&gt;
+  &lt;string&gt;NEW SINGLE 2018&lt;/string&gt;
+  &lt;string&gt;New 2018&lt;/string&gt;
+  &lt;string&gt;()&lt;/string&gt;
+  &lt;string&gt;(_)&lt;/string&gt;
+  &lt;string&gt;( )&lt;/string&gt;
+  &lt;string&gt;(  )&lt;/string&gt;
+  &lt;string&gt;(   )&lt;/string&gt;
+  &lt;string&gt;__&lt;/string&gt;
+  &lt;string&gt;_ _&lt;/string&gt;
+  &lt;string&gt;[]&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="SleepTimeOut_Seconds" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">300</Value>
+    </Setting>
+    <Setting Name="RemoveFromBeginningOfMedia" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;*) &lt;/string&gt;
+  &lt;string&gt;* Faixa * &lt;/string&gt;
+  &lt;string&gt;* * Faixa *&lt;/string&gt;
+  &lt;string&gt;* Track *&lt;/string&gt;
+  &lt;string&gt;Track *&lt;/string&gt;
+  &lt;string&gt;* - &lt;/string&gt;
+  &lt;string&gt;Cure - * - &lt;/string&gt;
+  &lt;string&gt;* &lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="SearchMusic" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="SearchVideos" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="SearchDocs" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="SearchApps" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="DocumentsLibrary" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="VideoExtensions" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;.mp4&lt;/string&gt;
+  &lt;string&gt;.avi&lt;/string&gt;
+  &lt;string&gt;.mkv&lt;/string&gt;
+  &lt;string&gt;.VOB&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="DocumentExtensions" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;.doc&lt;/string&gt;
+  &lt;string&gt;.docx&lt;/string&gt;
+  &lt;string&gt;.csv&lt;/string&gt;
+  &lt;string&gt;.ppt&lt;/string&gt;
+  &lt;string&gt;.pptx&lt;/string&gt;
+  &lt;string&gt;.xls&lt;/string&gt;
+  &lt;string&gt;.xlsx&lt;/string&gt;
+  &lt;string&gt;.pdf&lt;/string&gt;
+  &lt;string&gt;.rtf&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="VoiceVolume" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">100</Value>
+    </Setting>
+    <Setting Name="VoiceName" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ACB_MakePlayMusic" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ACB_MakePlayVideos" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ACB_MakeOpenDoc" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ACB_MakePleaseStart" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ACB_MakeSystemVolume" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ACB_MakeScreenBrightness" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ACB_MakeCommonWebsites" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="ACB_MakeHelpMakeAlarms" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="NB_BackColor" Type="System.Drawing.Color" Scope="User">
+      <Value Profile="(Default)">80, 80, 80</Value>
+    </Setting>
+    <Setting Name="NB_ShowIcon" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">True</Value>
+    </Setting>
+    <Setting Name="NB_FloatTime" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">7</Value>
+    </Setting>
+    <Setting Name="VC_DuckVolumeIf" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">60</Value>
+    </Setting>
+    <Setting Name="Startup_Voice" Type="System.String" Scope="User">
+      <Value Profile="(Default)">{TimeOfDay} {SirOrMa'am}. It is now {CurrentTime}. {WeatherNow}</Value>
+    </Setting>
+    <Setting Name="MyName" Type="System.String" Scope="User">
+      <Value Profile="(Default)">Simone</Value>
+    </Setting>
+    <Setting Name="MusicExtensions" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)">&lt;?xml version="1.0" encoding="utf-16"?&gt;
+&lt;ArrayOfString xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"&gt;
+  &lt;string&gt;.mp3&lt;/string&gt;
+  &lt;string&gt;.wma&lt;/string&gt;
+  &lt;string&gt;.m4a&lt;/string&gt;
+  &lt;string&gt;.wav&lt;/string&gt;
+  &lt;string&gt;.ogg&lt;/string&gt;
+&lt;/ArrayOfString&gt;</Value>
+    </Setting>
+    <Setting Name="AccessDeniedFolders" Type="System.Collections.Specialized.StringCollection" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="BackColor" Type="System.Drawing.Color" Scope="User">
+      <Value Profile="(Default)">64, 64, 64</Value>
+    </Setting>
+    <Setting Name="TextColor" Type="System.Drawing.Color" Scope="User">
+      <Value Profile="(Default)">LightGray</Value>
+    </Setting>
+    <Setting Name="HighlightColor" Type="System.Drawing.Color" Scope="User">
+      <Value Profile="(Default)">Aqua</Value>
+    </Setting>
+    <Setting Name="SpecialColor" Type="System.Drawing.Color" Scope="User">
+      <Value Profile="(Default)">OrangeRed</Value>
+    </Setting>
+    <Setting Name="SectorThickness" Type="System.Int32" Scope="User">
+      <Value Profile="(Default)">66</Value>
+    </Setting>
+    <Setting Name="UpdateFileListOnStartUp" Type="System.Boolean" Scope="User">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
